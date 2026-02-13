@@ -1,0 +1,393 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@font-face {
+  font-family: "boogalooregular";
+  src: url("boogaloo-regular-webfont.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* CSS */
+h1 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-size: 1.75rem;
+}
+
+/*************** Font *********************/
+
+/* Font family: notabel */
+
+/*************** Farver *********************/
+
+/** Baggrund **/
+.color1 {
+  color: #eddbc2;
+}
+
+/** h1 og h3 **/
+.color2 {
+  color: #74342b;
+}
+
+/** skygge for h1 **/
+.color3 {
+  color: #704242;
+}
+
+/*** padder (ramme) ****/
+.color4 {
+  color: #8fa4d1;
+}
+
+/**** header ****/
+.color5 {
+  color: #99a680;
+}
+
+/* skrift til h2 */
+.color6 {
+  color: #874342;
+}
+
+/*************** Generalt *******************/
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #eddbc2;
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+main {
+  max-width: 1200px;
+  background-color: #eddbc2;
+  padding: 2rem;
+  margin: 2rem auto;
+  border-radius: 10px;
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+body {
+  background-color: #99a680;
+  margin-left: 1.5rem;
+  margin: 1.5rem;
+}
+
+footer {
+  max-width: 1200px;
+  display: flex;
+  margin: 1.5rem auto;
+  position: sticky;
+  top: 0;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #eddbc2;
+
+  /* design af footer */
+  background-color: #eddbc2;
+  padding-top: 0.5rem;
+  border-radius: 15px;
+  height: 2.5rem;
+  color: #74342b;
+  font-size: 1rem;
+  font-family: "boogalooregular", sans-serif;
+  padding: 20px;
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+/***/
+
+h1 {
+  margin-block: 0.4rem;
+  font-family: "Notable", sans-serif;
+  font-size: 4rem;
+  text-transform: uppercase;
+  color: #74342b;
+  letter-spacing: 1rem;
+  text-shadow: 8px 8px 12px #704242;
+}
+h2 {
+  color: #874342;
+  font-family: "boogalooregular", sans-serif;
+}
+
+h3 {
+  color: #74342b;
+  font-family: "boogalooregular", sans-serif;
+}
+p {
+  line-height: 1.5rem;
+  font-size: 1.2rem;
+  text-wrap: pretty;
+  max-width: 65ch;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  padding: 0px;
+}
+
+/****** menu ******/
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu li {
+  margin-right: 20px;
+}
+.menu li:last-child {
+  margin-right: 0;
+}
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #74342b;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  font-family: "boogalooregular", sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+  padding-inline: 1rem;
+  border-radius: 10px;
+  border: 4px solid #8fa4d1;
+  padding: 5px;
+  background-color: #99a680;
+}
+.menu a:hover {
+  color: #74342b;
+  background-color: #8fa4d1;
+}
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
+
+/*************** Forside *********************/
+.introforside {
+  margin-block: 0.5rem 2rem;
+  line-height: 1.5rem;
+}
+
+.h2computerihjemmet {
+  margin-block: 2rem 0.5rem;
+}
+
+.linkforside {
+  background-color: #99a680;
+  color: #74342b;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  padding-inline: 1rem;
+  font-family: "boogalooregular", sans-serif;
+  border: 4px solid #8fa4d1;
+  padding: 5px;
+}
+.linkforside a:hover {
+  color: #74342b;
+  background-color: #8fa4d1;
+}
+
+.pforside {
+  margin-block: 0.5rem 2rem;
+  line-height: 1.5rem;
+}
+.grid_1-1 {
+  line-height: 1.7rem;
+  margin-block: 0.1rem 2rem;
+  font-size: 1.2rem;
+}
+dt {
+  font-weight: bold;
+}
+
+/* billeder til forside */
+.billed1_forside {
+  border: 7px solid #8fa4d1;
+  margin-block: 1rem 2rem;
+}
+.order {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+/*************** Min computer *********************/
+.h2type {
+  margin-block: 1.5rem 0.5rem;
+}
+
+.pmincomputer {
+  margin-block: 0.5rem 2rem;
+}
+
+.h2specifikationer {
+  margin-block: 0.5rem 0.5rem;
+}
+
+.mincomp_specifikationer {
+  margin-block: 0.7rem 2rem;
+  margin-left: 2rem;
+  line-height: 1.2rem;
+  letter-spacing: 0.03rem;
+  font-size: 1.2rem;
+}
+/* billeder til min computer */
+.billed1_mincomputer {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+/*************** Operativsystem *********************/
+.opmac {
+  margin-block: 1.5rem 0.5rem;
+  line-height: 1.4rem;
+}
+
+.tredje {
+  margin-block: 0.5rem 2.5rem;
+}
+
+.h2windows {
+  margin-block: 2.5rem 0.5rem;
+}
+
+.windowstredje {
+  margin-block: 0.5rem 2rem;
+}
+
+.h2togm {
+  margin-block: 2rem 1rem;
+}
+/* billeder til operativesystemer */
+
+.billed1_opera {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+  background-color: #704242;
+}
+.billed2_opera {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed3_opera {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+/*************** Komponenter *********************/
+.h2vk {
+  margin-block: 2rem 0.5rem;
+}
+.pvk {
+  margin-block: 0rem 2rem;
+}
+.h2køling {
+  margin-block: 2rem 0.5rem;
+}
+.h3luftk {
+  margin-block: 0.5rem 0.4rem;
+}
+.h3vandk {
+  margin-block: 2rem 0.3rem;
+}
+.pvandk {
+  margin-block: 0.3rem 2rem;
+}
+.h2mother {
+  margin-block: 2rem 0.5rem;
+}
+.pmother {
+  margin-block: 0.5rem 2.5rem;
+}
+/* billeder til komponenter */
+
+.billed1_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed2_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed3_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed4_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed5_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.billed6_komp {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+
+/*************** Galleri *********************/
+
+.h2galleri {
+  margin-block: 2rem 1rem;
+}
+
+.afsnitudseende {
+  margin-block: 1rem 2rem;
+}
+/* billeder i galleri */
+.img1 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.img2 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.img3 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.img4 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.img5 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
+.img6 {
+  border: 7px solid #8fa4d1;
+  margin-block: 2rem 2rem;
+}
